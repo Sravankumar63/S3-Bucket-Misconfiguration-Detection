@@ -1,0 +1,42 @@
+[
+  {
+    "name": "secure-demo",
+    "public": false,
+    "block": true,
+    "acl": false,
+    "versioning": true,
+    "logging": true,
+    "encryption": "AES256",
+    "classification": "Internal"
+  },
+  {
+    "name": "employee-demo",
+    "public": true,
+    "block": false,
+    "acl": false,
+    "versioning": true,
+    "logging": false,
+    "encryption": "AES256",
+    "classification": "Confidential"
+  },
+  {
+    "name": "backup-demo",
+    "public": false,
+    "block": true,
+    "acl": false,
+    "versioning": false,
+    "logging": false,
+    "encryption": "AES256",
+    "classification": "Internal"
+  },
+  {
+    "name": "policy-demo",
+    "public": false,
+    "block": false,
+    "acl": true,
+    "versioning": true,
+    "logging": true,
+    "encryption": "AES256",
+    "classification": "Restricted"
+  }
+]
